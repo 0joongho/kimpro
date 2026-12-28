@@ -1,0 +1,22 @@
+# Netlify _headers — v3.3 (2026-12-21)
+# 전 경로 기본 보안 헤더 · 이미지 AI 학습 거부(X-Robots-Tag: noimageai) · 정적 자산 캐시
+# (HTML 전체에는 색인·AI 차단 헤더를 걸지 않는다 — 검색 노출·AI 검색 인용 유지)
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/images/*
+  Cache-Control: public, max-age=604800
+  X-Robots-Tag: noimageai
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8

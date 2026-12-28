@@ -1,0 +1,26 @@
+# 0joongho.kr v3.8 — Netlify 설정 (정적 사이트, 저장소 루트를 그대로 배포)
+# Build command: 없음 (정적 파일) / Publish directory: "." (저장소 루트)
+[build]
+  publish = "."
+
+# scripts/, .github/, 안내 문서는 사이트 자산이 아니므로 검색 색인만 막아 둔다.
+# (비밀번호·토큰 등 민감 정보는 없으며, 정적 배포라 파일 자체는 남아 있어도 무해하다.)
+[[headers]]
+  for = "/scripts/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/.github/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/README-AUTO-SYNC.md"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/netlify.toml"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
