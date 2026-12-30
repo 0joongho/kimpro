@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 0joongho.kr v3.8 (2026-12-28) — 칼럼 6편(수술실 CCTV·의무기록 수정·경찰 조서) · Article+FAQPage JSON-LD · llms.txt -->
+<!-- 0joongho.kr v3.9 (2026-12-31) — 히어로 카피·신뢰 배지 4칸·6가지 상황·병의원 정기자문 배너 -->
 <html lang="ko" data-wide>
 <head>
 <meta charset="utf-8">
@@ -876,6 +876,144 @@
     .foot-brand .brand-foot { height: 30px; }
     .foot-brand .brand-sep { height: 25px; }
   }
+  /* ---------- v3.9: Hero trust strip ---------- */
+  .trust-strip {
+    list-style: none;
+    margin: 46px 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border-top: 1px solid var(--ink);
+    border-bottom: 1px solid var(--line);
+  }
+  .trust-item {
+    padding: 15px 18px;
+    border-left: 1px solid var(--line);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+  }
+  .trust-item:first-child { border-left: 0; padding-left: 0; }
+  .trust-item:last-child { padding-right: 0; }
+  @media (max-width: 940px) {
+    .trust-strip { margin-top: 34px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .trust-item { padding: 12px 14px; font-size: 13.5px; }
+    .trust-item:nth-child(odd) { border-left: 0; padding-left: 0; }
+    .trust-item:nth-child(even) { padding-right: 0; }
+    .trust-item:nth-child(n+3) { border-top: 1px solid var(--line-soft); }
+  }
+
+  /* ---------- v3.9: 6 situations ---------- */
+  .situations-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-top: 1px solid var(--ink);
+    border-left: 1px solid var(--line);
+  }
+  .situation-card {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 24px 24px 22px;
+    border-right: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    background: var(--white);
+  }
+  .situation-num {
+    font-family: var(--serif);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    line-height: 1.4;
+    color: var(--bronze);
+  }
+  .situation-card h3 {
+    font-family: var(--serif);
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.46;
+    letter-spacing: -0.02em;
+  }
+  .situation-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--muted);
+  }
+  .situation-link {
+    margin-top: auto;
+    padding-top: 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    align-self: flex-start;
+    font-size: 13.5px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    color: var(--bronze);
+    text-decoration: none;
+  }
+  .situation-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+  @media (max-width: 1000px) {
+    .situations-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 620px) {
+    .situations-grid { grid-template-columns: 1fr; }
+    .situation-card { padding: 20px 18px 18px; }
+    .situation-card h3 { font-size: 18px; }
+  }
+
+  /* ---------- v3.9: Retainer banner ---------- */
+  .retainer-band { padding: 0 0 64px; }
+  .retainer-box {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(220px, 260px);
+    gap: 24px 52px;
+    align-items: center;
+    padding: 40px 44px;
+    background: var(--ink);
+    border-radius: 2px;
+  }
+  .retainer-box h2 {
+    font-family: var(--serif);
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+    color: var(--paper);
+  }
+  .retainer-box p {
+    margin-top: 12px;
+    font-size: 15.5px;
+    line-height: 1.78;
+    color: #D8D3C8;
+  }
+  .retainer-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+  }
+  .retainer-actions .btn { padding: 0 16px; font-size: 14.5px; }
+  .btn-paper { border-color: var(--paper); background: var(--paper); color: var(--ink); }
+  .btn-paper:hover { background: #E7E2D6; border-color: #E7E2D6; color: var(--ink); }
+  .retainer-link {
+    align-self: center;
+    padding-bottom: 2px;
+    border-bottom: 1px solid rgba(250, 249, 246, .32);
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: #D8D3C8;
+    text-decoration: none;
+  }
+  .retainer-link:hover { color: var(--paper); border-color: var(--paper); }
+  @media (max-width: 860px) {
+    .retainer-band { padding: 0 0 46px; }
+    .retainer-box { grid-template-columns: 1fr; padding: 30px 24px; gap: 22px; }
+    .retainer-box h2 { font-size: 23px; }
+    .retainer-actions { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+  }
   /* ===== v3.3 (2026-12-21): 부드러운 복사·우클릭 방지 ===== */
   body {
     -webkit-user-select: none;
@@ -924,8 +1062,8 @@
   <div class="container hero-grid">
     <div class="hero-main">
       <p class="hero-kicker">두발로 뛰는 변호사 김영중</p>
-      <h1 class="hero-title">검사를 역임한 시각으로, <br>의료와 형사의 첫 단추를 <br>바로잡습니다.</h1>
-      <p class="hero-desc">의정부지방검찰청 보건·의료 사건 전담 등 검사 재직 경험을 바탕으로, 사건 초기 기록 검토부터 수사 동행·조정·재판까지 직접 수행합니다. <br>병의원 개설·운영 자문은 계약 단계에서 수사기관과 보건소가 문제 삼는 지점을 미리 점검합니다.</p>
+      <h1 class="hero-title">기소를 결정하던 시선으로, <br>첫 진술부터 직접 지킵니다.</h1>
+      <p class="hero-desc">보건·의료 사건 전담검사를 역임한 파트너변호사가 초기 기록 검토부터 수사 동행·조정·재판까지 직접 수행합니다.</p>
       <div class="hero-actions">
         <a class="btn btn-solid" href="tel:0269566886">전화 상담 02-6956-6886</a>
         <a class="btn-link" href="https://m.blog.naver.com/yj_casefiles">네이버 블로그 판례 <span class="arr" aria-hidden="true">↗</span></a>
@@ -948,7 +1086,62 @@
       </dl>
     </aside>
   </div>
+  <div class="container">
+    <ul class="trust-strip" aria-label="핵심 포인트">
+      <li class="trust-item">보건·의료 전담검사 역임</li>
+      <li class="trust-item">파트너변호사 전 과정 직접 관여</li>
+      <li class="trust-item">평일 저녁 사전예약</li>
+      <li class="trust-item">비밀 접수</li>
+    </ul>
+  </div>
 </section>
+
+  <section class="index-section bg-white" id="situations">
+    <div class="container index-layout">
+      <div class="index-label"><h2>원장님이 오늘 마주치는 6가지 상황</h2></div>
+      <div class="index-body">
+        <p class="section-lead">출석요구서, 영상 요구, 기록 수정, 계약 불안 — 지금 겪는 상황에서 먼저 확인할 법령·판례 기준으로 바로 연결했습니다.</p>
+        <div class="situations-grid">
+          <article class="situation-card">
+            <span class="situation-num" aria-hidden="true">01</span>
+            <h3>경찰서 출석요구서를 받았습니다</h3>
+            <p>조서 열람·이의제기·탄핵증거 기준</p>
+            <a class="situation-link" href="columns/police-statement-review.html">기준 확인 <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="situation-card">
+            <span class="situation-num" aria-hidden="true">02</span>
+            <h3>수술실 CCTV 영상을 요구합니다</h3>
+            <p>열람·제공 사유 3가지와 30일 보관 의무</p>
+            <a class="situation-link" href="columns/operating-room-cctv.html">기준 확인 <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="situation-card">
+            <span class="situation-num" aria-hidden="true">03</span>
+            <h3>의무기록을 수정·추가해도 되나요?</h3>
+            <p>원본 보존 의무와 거짓 수정 처벌 기준</p>
+            <a class="situation-link" href="columns/medical-record-modification.html">기준 확인 <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="situation-card">
+            <span class="situation-num" aria-hidden="true">04</span>
+            <h3>MSO·동업·인센티브가 불안합니다</h3>
+            <p>사무장병원·환자 유인 평가 기준</p>
+            <a class="situation-link" href="columns/mso-revenue-fee.html">기준 확인 <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="situation-card">
+            <span class="situation-num" aria-hidden="true">05</span>
+            <h3>환자 클레임, 먼저 사과하면 불리한가요?</h3>
+            <p>유감 표시의 증거 사용과 2027년 개정법</p>
+            <a class="situation-link" href="columns/medical-dispute-act-2027.html">기준 확인 <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="situation-card">
+            <span class="situation-num" aria-hidden="true">06</span>
+            <h3>원내 안전사고·중대재해가 걱정됩니다</h3>
+            <p>5인 이상 의원부터 중대재해처벌법 적용</p>
+            <a class="situation-link" href="columns/clinic-serious-accidents-act.html">기준 확인 <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <section class="index-section" id="practice">
     <div class="container index-layout">
@@ -1149,6 +1342,22 @@
             <span class="insight-arrow" aria-hidden="true">↗</span>
           </a>
           <!-- BLOG_CASES_END -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="retainer-band" aria-labelledby="retainer-title">
+    <div class="container">
+      <div class="retainer-box">
+        <div>
+          <h2 id="retainer-title">병의원 정기자문</h2>
+          <p>분쟁이 터진 뒤보다 터지기 전에 — 개원의·네트워크 병원·의사단체를 위한 정기자문(의료광고·계약·민원·수사 초기 대응)</p>
+        </div>
+        <div class="retainer-actions">
+          <a class="btn btn-paper" href="tel:0269566886">전화 문의 02-6956-6886</a>
+          <a class="retainer-link" href="#contact">상담 및 오시는 길 <span aria-hidden="true">→</span></a>
+          <a class="retainer-link" href="https://raunlaw.com/medical" target="_blank" rel="noopener">공식 센터 홈페이지 <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </div>
