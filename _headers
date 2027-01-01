@@ -20,3 +20,7 @@
 
 /sitemap.xml
   Content-Type: application/xml; charset=utf-8
+
+# 예약 공개 대기 칼럼(미공개) — 검색 색인·AI 인용 차단. 공개되면 columns/ 로 이동하며 이 경로를 벗어난다.
+/scheduled-columns/*
+  X-Robots-Tag: noindex, nofollow
