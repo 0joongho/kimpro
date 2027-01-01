@@ -1,0 +1,7 @@
+.git
+.github
+scripts
+scheduled-columns
+README-AUTO-SYNC.md
+netlify.toml
+wrangler.jsonc
