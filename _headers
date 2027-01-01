@@ -24,3 +24,19 @@
 # 예약 공개 대기 칼럼(미공개) — 검색 색인·AI 인용 차단. 공개되면 columns/ 로 이동하며 이 경로를 벗어난다.
 /scheduled-columns/*
   X-Robots-Tag: noindex, nofollow
+
+# 비사이트 자산 검색 색인 차단 (Cloudflare Workers/Pages 공용)
+/scripts/*
+  X-Robots-Tag: noindex, nofollow
+
+/.github/*
+  X-Robots-Tag: noindex, nofollow
+
+/README-AUTO-SYNC.md
+  X-Robots-Tag: noindex, nofollow
+
+/netlify.toml
+  X-Robots-Tag: noindex, nofollow
+
+/wrangler.jsonc
+  X-Robots-Tag: noindex, nofollow
